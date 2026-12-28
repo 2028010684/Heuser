@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hogwarts Memory Challenge</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="game-shell">
+    <p class="eyebrow">HOGWARTS SCHOOL OF WITCHCRAFT AND WIZARDRY</p>
+    <h1>Hogwarts Memory Challenge</h1>
+    <p class="intro">Watch the magical pattern, then repeat it in the correct order.</p>
+
+    <section class="stats" aria-label="Game statistics">
+      <div><span class="stat-label">LEVEL</span><strong id="level">1</strong></div>
+      <div><span class="stat-label">SCORE</span><strong id="score">0</strong></div>
+      <div><span class="stat-label">BEST</span><strong id="best">0</strong></div>
+    </section>
+
+    <p id="message" class="message" aria-live="polite">Press Start to begin your training.</p>
+
+    <section class="game-board" aria-label="Four magical house buttons">
+      <button class="house gryffindor" data-house="0" aria-label="Gryffindor">
+        <span class="crest">🦁</span><span>Gryffindor</span>
+      </button>
+      <button class="house slytherin" data-house="1" aria-label="Slytherin">
+        <span class="crest">🐍</span><span>Slytherin</span>
+      </button>
+      <button class="house ravenclaw" data-house="2" aria-label="Ravenclaw">
+        <span class="crest">🦅</span><span>Ravenclaw</span>
+      </button>
+      <button class="house hufflepuff" data-house="3" aria-label="Hufflepuff">
+        <span class="crest">🦡</span><span>Hufflepuff</span>
+      </button>
+    </section>
+
+    <div class="controls">
+      <button id="startBtn" class="start-button">Start Game</button>
+      <button id="restartBtn" class="restart-button" disabled>Restart</button>
+    </div>
+    <p class="hint">Each round adds one new house to the pattern. How far can you go?</p>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
